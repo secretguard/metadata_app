@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projects\\metadataApp\\MetdataApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\metdataapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:metdataapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\services\\metadataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:services\\metadataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\models\\metadataresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:models\\metadataresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\views\\home\\showmetadata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:views\\home\\showmetadata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\models\\compareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:models\\compareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\views\\home\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:views\\home\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\views\\file\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:views\\file\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|c:\\projects\\metadataapp\\metdataapp\\controllers\\filecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AF5BE9-23F9-47B9-B003-D71AFDB81B0D}|MetdataApp.csproj|solutionrelative:controllers\\filecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MetadataService.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Services\\MetadataService.cs",
+              "RelativeDocumentMoniker": "Services\\MetadataService.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Services\\MetadataService.cs",
+              "RelativeToolTip": "Services\\MetadataService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAIAwwE0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T00:36:48.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompareViewModel.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Models\\CompareViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\CompareViewModel.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Models\\CompareViewModel.cs",
+              "RelativeToolTip": "Models\\CompareViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T00:34:33.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MetadataResult.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Models\\MetadataResult.cs",
+              "RelativeDocumentMoniker": "Models\\MetadataResult.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Models\\MetadataResult.cs",
+              "RelativeToolTip": "Models\\MetadataResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T00:33:44.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MetdataApp",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\MetdataApp.csproj",
+              "RelativeDocumentMoniker": "MetdataApp.csproj",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\MetdataApp.csproj",
+              "RelativeToolTip": "MetdataApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T00:31:55.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T01:13:52.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShowMetadata.cshtml",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\ShowMetadata.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ShowMetadata.cshtml",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\ShowMetadata.cshtml",
+              "RelativeToolTip": "Views\\Home\\ShowMetadata.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T00:38:04.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T01:05:16.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Compare.cshtml",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\Compare.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Compare.cshtml",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Home\\Compare.cshtml",
+              "RelativeToolTip": "Views\\Home\\Compare.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T00:38:46.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T00:39:02.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T00:46:25.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Views\\File\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\File\\Index.cshtml",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Views\\File\\Index.cshtml",
+              "RelativeToolTip": "Views\\File\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T00:37:41.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileController.cs",
+              "DocumentMoniker": "C:\\projects\\metadataApp\\MetdataApp\\Controllers\\FileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FileController.cs",
+              "ToolTip": "C:\\projects\\metadataApp\\MetdataApp\\Controllers\\FileController.cs",
+              "RelativeToolTip": "Controllers\\FileController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T00:37:11.036Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Upload File";
+}
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h4>Upload File</h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="ShowMetadata" asp-controller="Home" enctype="multipart/form-data" method="post" class="mb-3">
+                <div class="mb-3">
+                    <input type="file" class="form-control" name="file" accept=".jpg,.jpeg,.png,.pdf,.docx" required />
+                </div>
+                <button type="submit" class="btn btn-success">Show Metadata</button>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,58 @@
+﻿@model MetadataApp.Models.CompareViewModel
+@{
+    ViewData["Title"] = "Compare Metadata";
+}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card shadow-sm mb-3">
+                <div class="card-header bg-danger text-white">
+                    <h5>Original (SHA256: @Model.Original.FileHash)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-sm">
+                            <thead class="table-dark"><tr><th>Field</th><th>Value</th></tr></thead>
+                            <tbody>
+                                @foreach(var item in Model.Original.Metadata)
+                                {
+                                    <tr><td>@item.Key</td><td>@item.Value</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card shadow-sm mb-3">
+                <div class="card-header bg-success text-white">
+                    <h5>Cleaned (SHA256: @Model.CleanedHash)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-sm">
+                            <thead class="table-dark"><tr><th>Field</th><th>Value</th></tr></thead>
+                            <tbody>
+                                @foreach(var item in Model.Cleaned.Metadata)
+                                {
+                                    <tr><td>@item.Key</td><td>@item.Value</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-3">
+        <a href="data:application/octet-stream;base64,@Model.CleanedBase64" 
+           download="cleaned_@Model.FileName" 
+           class="btn btn-primary">
+           Download Cleaned File
+        </a>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary ms-2">Upload Another File</a>
+    </div>
+</div>
